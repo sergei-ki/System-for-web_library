@@ -1,8 +1,8 @@
 <?php
 $host = 'MySQL-8.0';
-$db   = 'library_db';  // Имя твоей базы
+$db   = 'library_db';
 $user = 'root';
-$pass = '';  // Пустой в OpenServer
+$pass = '';
 $charset = 'utf8mb4';
 
 $dsn = "mysql:host=$host;dbname=$db;charset=$charset";
@@ -15,7 +15,6 @@ $options = [
 
 try {
     $pdo = new PDO($dsn, $user, $pass, $options);
-    echo "Успешно подключено";
 } catch (\PDOException $e) {
     die("Ошибка подключения: " . $e->getMessage());
 }
