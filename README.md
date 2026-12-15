@@ -130,7 +130,7 @@ library_is/
 
 | Участник         | Зона ответственности    | GitHub                                          |
 | ---------------- | ----------------------- | ----------------------------------------------- |
-| Золотухин Сергей | Координация команды     | [Профиль](https://github.com/zolotuhins322-ops) |
-| Макова Мария     | БД                      | [Профиль](https://github.com/marimakova00-afk)  |
-| Каризин Сергей   | Backend                 | [Профиль](https://github.com/sergei-ki)         |
+| Золотухин Сергей | Координация команды, БД | [Профиль](https://github.com/zolotuhins322-ops) |
+| Макова Мария     | Backend                 | [Профиль](https://github.com/marimakova00-afk)  |
+| Каризин Сергей   | Frontend                | [Профиль](https://github.com/sergei-ki)         |
 | Харзеева Есения  | Frontend, Дизайн, Figma | [Профиль](https://github.com/eseniarfhfvh)      |
